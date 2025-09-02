@@ -1,0 +1,11 @@
+python-dotenv
+langchain_community
+tiktoken
+langchain-openai
+langchainhub
+chromadb
+langchain
+langgraph
+tavily-python
+ipykernel
+beautifulsoup4==4.13.
